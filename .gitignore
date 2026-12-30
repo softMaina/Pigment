@@ -1,0 +1,7 @@
+.godot/
+.DS_Store
+*.dat
+*.apk
+*.aab
+*.keystore
+.env*
